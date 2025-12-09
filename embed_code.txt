@@ -1,0 +1,8 @@
+Video URL:
+https://iamfedupwithallthis.github.io/player/?list=https://raw.githubusercontent.com/iamfedupwithallthis/de49ac46c1a70015/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://iamfedupwithallthis.github.io/player/?list=https://raw.githubusercontent.com/iamfedupwithallthis/de49ac46c1a70015/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/0VXCR0pc/ep32-thumbnail.jpg
